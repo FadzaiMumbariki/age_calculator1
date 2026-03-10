@@ -1,0 +1,2 @@
+a = input("What is your birth year\n")
+print( "Your age"+ str(2026 -int(a))+ "years old" )
